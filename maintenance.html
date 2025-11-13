@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maintenance - Event Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <nav class="navbar">
+        <div class="nav-brand">Event System</div>
+        <ul class="nav-links">
+            <li><a href="reports.html">Reports</a></li>
+            <li><a href="transactions.html">Transactions</a></li>
+            <li><a href="update-membership.html">Update Membership</a></li>
+            <li id="maintenance-menu"><a href="maintenance.html">Maintenance</a></li>
+            <li><a href="#" id="logout-btn">Logout</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="form-card">
+            <h2>Admin Maintenance</h2>
+            <p>This page is for administrators only. You can manage users and system settings here.</p>
+            
+            <button class="btn btn-danger">Delete User</button>
+            <button class="btn">Modify System Settings</button>
+
+        </div>
+    </div>
+
+    <script src="auth.js"></script>
+</body>
+</html>

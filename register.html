@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Membership</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <form id="membership-form" class="form-card">
+            <h2>Add Membership</h2>
+            
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+            
+            <div class="form-group">
+                <label>Membership Plan</label>
+
+            <div class="form-group">
+                <label>Membership Plan</label>
+                <div class="radio-group">
+                    <input type="radio" id="6months" name="membership" value="6" checked>
+                    <label for="6months">6 Months</label>
+                    
+                    <input type="radio" id="1year" name="membership" value="12">
+                    <label for="1year">1 Year</label>
+                    
+                    <input type="radio" id="2years" name="membership" value="24">
+                    <label for="2years">2 Years</label>
+                </div>
+            </div>
+            
+            <button type="submit" class="btn">Submit</button>
+        </form>
+    </div>
+    <script src="register.js"></script>
+</body>
+</html>

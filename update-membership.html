@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update Membership</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <form id="update-form" class="form-card">
+            <h2>Update Membership</h2>
+            
+            <div class="form-group">
+                <label for="membership-number">Membership Number</label>
+                <input type="text" id="membership-number" name="membership-number" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" readonly>
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" readonly>
+            </div>
+
+            <div class="form-group">
+                <label>Action</label>
+                <div class="radio-group">
+                    <input type="radio" id="extend" name="action" value="extend" checked>
+                    <label for="extend">Extend Membership (6 mo)</label>
+                    
+                    <input type="radio" id="cancel" name="action" value="cancel">
+                    <label for="cancel">Cancel Membership</label>
+                </div>
+            </div>
+            
+            <button type="submit" class="btn">Confirm Update</button>
+
+            <p class="form-link">
+                <a href="login.html">Logout</a>
+            </p>
+        </form>
+    </div>
+    </body>
+</html>

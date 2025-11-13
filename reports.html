@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reports - Event Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <nav class="navbar">
+        <div class="nav-brand">Event System</div>
+        <ul class="nav-links">
+            <li><a href="reports.html">Reports</a></li>
+            <li><a href="#">Transactions</a></li>
+            <li><a href="update-membership.html">Update Membership</a></li>
+            <li id="maintenance-menu"><a href="maintenance.html">Maintenance</a></li>
+            <li><a href="#" id="logout-btn">Logout</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="form-card">
+            <h2>Membership Reports</h2>
+            <p>This page will display system reports. Both Admins and Users can access this page.</p>
+            
+            <table class="report-table">
+                <thead>
+                    <tr>
+                        <th>Member ID</th>
+                        <th>Name</th>
+                        <th>Membership Status</th>
+                        <th>Expiry Date</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>001</td>
+                        <td>Admin User</td>
+                        <td>Active</td>
+                        <td>2026-11-13</td>
+                    </tr>
+                    <tr>
+                        <td>002</td>
+                        <td>Regular User</td>
+                        <td>Active</td>
+                        <td>2026-05-13</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </div>
+    </div>
+
+    <script src="auth.js"></script>
+</body>
+</html>
